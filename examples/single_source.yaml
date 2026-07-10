@@ -1,0 +1,19 @@
+---
+grid_parameters:
+  nx: 250
+  ny: 250
+  pml_size: 50
+  dx: 0.001
+  c: 343.0
+  num_steps: 500
+  frame_skip: 2
+  max_val: 0.0000001
+point_sources:
+  - 0:
+    x: 125
+    y: 125
+    amplitude: 1.0
+    frequency: 8000.0
+    phase: 0.0
+    t_ramp: 0.0005
+...
